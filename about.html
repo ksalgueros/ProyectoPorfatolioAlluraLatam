@@ -1,0 +1,60 @@
+<!-- 🧱 Indica que el documento está escrito en HTML5 -->
+<!DOCTYPE html>
+
+<!-- 🌐 Etiqueta raíz del documento HTML, con idioma español de México -->
+<html lang="es-mx">
+
+<head>
+    <!-- 🔤 Define la codificación de caracteres como UTF-8 (permite acentos y símbolos especiales) -->
+    <meta charset="UTF-8">
+
+    <!-- 📱 Hace que la página se adapte al ancho del dispositivo (responsive design) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 🏷️ Título que aparece en la pestaña del navegador -->
+    <title>Portafolio</title>
+
+    <!-- 🎨 Enlace al archivo CSS externo que contiene los estilos visuales -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <!-- 🧭 Encabezado principal de la página -->
+    <header class="header">
+        <!-- 📂 Menú de navegación -->
+        <nav class="header__menu">
+            <!-- 🔗 Enlace a la página principal -->
+            <a class="header__menu__link" href="index.html">Home</a>
+            <!-- 🔗 Enlace a la sección "Sobre mí" -->
+            <a class="header__menu__link" href="about.html">Sobre mí</a>
+        </nav>
+    </header>
+
+    <!-- 🖼️ Contenido principal de la página -->
+    <main class="presentacion">
+        <!-- 📄 Sección que contiene el texto de presentación personal -->
+        <section class="presentacion__contenido">
+            <!-- 🧠 Título principal de la sección -->
+            <h1 class="presentacion__contenido__titulo">Sobre mí</h1>
+
+            <!-- 📝 Primer párrafo con texto de ejemplo (tipo lorem ipsum) -->
+            <p class="presentacion__contenido__texto">
+                Analista Administrativo con más de 10 años de experiencia en banca y servicios financieros, especializado en procesos críticos, formalización de créditos y mejora operativa. Domino herramientas como Excel avanzado, Power BI, Tableau y SQL para el análisis de datos y la optimización de tiempos de respuesta.
+            </p>
+
+            <!-- 📝 Segundo párrafo con texto extendido de ejemplo -->
+            <p class="presentacion__contenido__texto">
+                Me enfoco en la eficiencia, la mejora continua y la toma de decisiones informadas. Me definen mi pensamiento analítico, capacidad de adaptación y orientación a resultados. Busco aportar valor a través de procesos más ágiles, automatizados y eficientes
+            </p>
+        </section>
+
+        <!-- 🖼️ Imagen de presentación con texto alternativo para accesibilidad -->
+        <img class="presentacion__imagen" src="./assets/Imagen.png" alt="Foto de Ana García desarrollando un proyecto">
+    </main>
+
+    <!-- 🧾 Pie de página con crédito -->
+    <footer class="footer">
+        <p>Desarrollado por Alura Latam</p>
+    </footer>
+</body>
+</html>

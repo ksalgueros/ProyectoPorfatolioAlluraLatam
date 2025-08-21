@@ -1,0 +1,151 @@
+/* 🎨 Importa fuentes desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+
+/* 🌐 Define variables globales para colores y fuentes */
+:root {
+    --color-primaria: #000000;           /* Fondo principal: negro */
+    --color-secundaria: #F6F6F6;         /* Texto principal: blanco suave */
+    --color-terciaria: #22D4FD;          /* Color destacado: azul claro */
+    --color-hover: #272727;              /* Color al pasar el mouse */
+
+    --fuente-krona: 'Krona One', sans-serif;       /* Fuente para títulos */
+    --fuente-montserrat: 'Montserrat', sans-serif; /* Fuente para texto general */
+}
+
+/* 🔄 Elimina márgenes y rellenos por defecto en todos los elementos */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* 🧍 Estilos base del cuerpo del documento */
+body {
+    box-sizing: border-box;                      /* Incluye padding y border en el tamaño total */
+    background-color: var(--color-primaria);     /* Fondo negro */
+    color: var(--color-secundaria);              /* Texto blanco suave */
+}
+
+/* 🧭 Estilos del encabezado */
+.header {
+    padding: 2% 0% 0% 15%;                       /* Espaciado superior e izquierdo */
+}
+
+/* 📂 Menú de navegación dentro del header */
+.header__menu {
+    display: flex;                               /* Organiza los enlaces en fila */
+    gap: 80px;                                   /* Espacio entre enlaces */
+}
+
+/* 🔗 Estilos de los enlaces del menú */
+.header__menu__link {
+    font-family: var(--fuente-montserrat);       /* Fuente moderna */
+    font-size: 1.5rem;                            /* Tamaño de texto grande */
+    font-weight: 600;                             /* Semi-negrita */
+    color: var(--color-terciaria);               /* Azul claro */
+    text-decoration: none;                       /* Sin subrayado */
+}
+
+/* 🖼️ Sección principal de presentación */
+.presentacion {
+    padding: 5% 15%;                             /* Espaciado interno */
+    display: flex;                               /* Organiza contenido e imagen en fila */
+    align-items: center;                         /* Centra verticalmente */
+    justify-content: space-between;              /* Separa los elementos horizontalmente */
+}
+
+/* 📄 Contenido textual de la presentación */
+.presentacion__contenido {
+    width: 50%;                                  /* Ocupa la mitad del ancho */
+    display: flex;                               /* Cuando usas display: flex; sin decirle nada más, el navegador por defecto acomoda los elementos en fila horizontal
+*/
+    flex-direction: column;                      /* Organiza en columna */
+    gap: 40px;                                   /* Espacio entre elementos */
+}
+
+/* 🧠 Título principal */
+.presentacion__contenido__titulo {
+    font-size: 2rem;
+    font-family: var(--fuente-krona);            /* Fuente destacada para títulos */
+}
+
+/* ✨ Texto destacado dentro del título */
+.titulo-destaque {
+    color: var(--color-terciaria);               /* Azul claro */
+}
+
+/* 📝 Párrafo de presentación */
+.presentacion__contenido__texto {
+    font-size: 1.5rem;
+    font-family: var(--fuente-montserrat);
+}
+
+/* 🔗 Contenedor de enlaces a redes sociales */
+.presentacion__enlaces {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+/* 📌 Subtítulo de la sección de enlaces */
+.presentacion__enlaces__subtitulo {
+    font-family: var(--fuente-krona);
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+/* 🔗 Estilos de cada enlace social */
+.presentacion__enlaces__link {
+    display: flex;
+    justify-content: center;
+    gap: 16px;                                   /* Espacio entre ícono y texto */
+    border: 2px solid var(--color-terciaria);    /* Borde azul claro */
+    width: 50%;
+    text-align: center;
+    border-radius: 8px;                          /* Bordes redondeados */
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 21.5px 0;
+    text-decoration: none;
+    color: var(--color-secundaria);              /* Texto blanco suave */
+    font-family: var(--fuente-montserrat);
+}
+
+/* 🖱️ Efecto al pasar el mouse por los enlaces */
+.presentacion__enlaces__link:hover {
+    background-color: var(--color-hover);        /* Fondo gris oscuro */
+}
+
+/* 🖼️ Imagen de presentación */
+.presentacion__imagen {
+    width: 50%;                                  /* Ocupa la mitad del ancho */
+}
+
+/* 🧾 Pie de página */
+.footer {
+    color: var(--color-primaria);                /* Texto negro */
+    background-color: var(--color-terciaria);    /* Fondo azul claro */
+    padding: 24px;
+    text-align: center;
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+/* 📱 Estilos para pantallas pequeñas (responsive) */
+@media (max-width: 1200px) {
+    .header {
+        padding: 10%;                            /* Más espacio en móviles */
+    }
+    .header__menu {
+        justify-content: center;                 /* Centra los enlaces */
+    }
+    .presentacion {
+        flex-direction: column-reverse;          /* Imagen debajo del texto */
+        padding: 5%;
+    }
+    .presentacion__contenido {
+        width: auto;                             /* Ocupa todo el ancho disponible */
+    }
+}
