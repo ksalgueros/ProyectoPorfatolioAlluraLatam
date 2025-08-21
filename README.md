@@ -9,7 +9,7 @@ Soy Analista Administrativo con más de 10 años de experiencia en banca y servi
 ## 🌐 Tecnologías utilizadas
 
 - HTML5 (estructura semántica)
-- CSS3 (Flexbox, diseño responsive)
+- CSS (Flexbox, diseño responsive)
 - Git & GitHub (control de versiones y documentación)
 - VS Code (editor de código)
 
